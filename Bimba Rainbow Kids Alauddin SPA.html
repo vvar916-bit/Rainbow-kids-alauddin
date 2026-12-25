@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bimba Rainbow Kids Alauddin — Makassar</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Fredoka & Nunito -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        heading: ['Fredoka', 'sans-serif'],
+                        body: ['Nunito', 'sans-serif'],
+                    },
+                    colors: {
+                        rk: {
+                            navy: '#1E1B4B',
+                            yellow: '#FFD93D',
+                            red: '#991B1B',
+                            blue: '#2563EB',
+                            cream: '#FFFDF4',
+                            soft: '#F4F4F6',
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        /* Playful Neobrutalism: compact 2px borders & subtle hard shadows */
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: #FFFDF4;
+            color: #1E1B4B;
+            overflow-x: hidden;
+        }
+        .neo-border {
+            border: 2px solid #1E1B4B;
+        }
+        .neo-shadow {
+            box-shadow: 3px 3px 0px #1E1B4B;
+        }
+        .neo-shadow-sm {
+            box-shadow: 2px 2px 0px #1E1B4B;
+        }
+        .neo-btn {
+            transition: transform 0.12s ease, box-shadow 0.12s ease;
+        }
+        .neo-btn:active {
+            transform: translate(2px, 2px);
+            box-shadow: 0px 0px 0px #1E1B4B;
+        }
+        .tab-active {
+            background-color: #FFD93D !important;
+            color: #1E1B4B !important;
+            box-shadow: 2px 2px 0px #1E1B4B;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="min-h-screen relative text-rk-navy selection:bg-rk-yellow selection:text-rk-navy">
+
+    <!-- ==================== BACKGROUND LAYER (z-0): EDGE-TO-EDGE TRANSLUCENT GRAY RAINBOW & SHAPES ==================== -->
+    <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden" aria-hidden="true">
+        <!-- Edge-to-edge translucent gray rainbow arc -->
+        <svg viewBox="0 0 1440 420" fill="none" xmlns="http://www.w3.org/2000/svg"
+             class="w-full h-auto absolute top-0 left-0 opacity-60" preserveAspectRatio="none">
+            <path d="M-80 340 Q720 -180 1520 340" stroke="#9CA3AF" stroke-opacity="0.20" stroke-width="34" stroke-linecap="round"/>
+            <path d="M-80 375 Q720 -145 1520 375" stroke="#6B7280" stroke-opacity="0.14" stroke-width="26" stroke-linecap="round"/>
+            <path d="M-80 405 Q720 -115 1520 405" stroke="#9CA3AF" stroke-opacity="0.12" stroke-width="20" stroke-linecap="round"/>
+        </svg>
+
+        <!-- Translucent gray decorative shapes: clouds, stars, circles, dots -->
+        <svg class="absolute top-16 left-4 w-24 h-14 opacity-30" viewBox="0 0 120 70" fill="none">
+            <path d="M25 58h70a18 18 0 0 0 2-35.8A24 24 0 0 0 51 16a20 20 0 0 0-36 14 15 15 0 0 0 10 28Z" fill="#9CA3AF" fill-opacity="0.35"/>
+        </svg>
+        <svg class="absolute top-28 right-6 w-28 h-16 opacity-25" viewBox="0 0 120 70" fill="none">
+            <path d="M25 58h70a18 18 0 0 0 2-35.8A24 24 0 0 0 51 16a20 20 0 0 0-36 14 15 15 0 0 0 10 28Z" fill="#6B7280" fill-opacity="0.30"/>
+        </svg>
+        <!-- Soft circles -->
+        <div class="absolute top-1/3 -left-10 w-36 h-36 rounded-full border-4 border-gray-400/20"></div>
+        <div class="absolute bottom-24 -right-12 w-44 h-44 rounded-full bg-gray-400/10 border-2 border-gray-400/20"></div>
+        <!-- Subtle stars -->
+        <svg class="absolute top-1/4 right-1/4 w-6 h-6 text-gray-400/35" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 8.3l6.1-.7L12 2z"/>
+        </svg>
+        <svg class="absolute bottom-1/3 left-8 w-5 h-5 text-gray-500/25" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 8.3l6.1-.7L12 2z"/>
+        </svg>
+        <!-- Soft dot grid -->
+        <div class="absolute bottom-16 left-1/4 grid grid-cols-4 gap-3 opacity-25">
+            <span class="w-1.5 h-1.5 rounded-full bg-gray-500"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-gray-500"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-gray-500"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-gray-500"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-gray-500"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-gray-500"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-gray-500"></span>
+            <span class="w-1.5 h-1.5 rounded-full bg-gray-500"></span>
+        </div>
+        <!-- Bottom subtle rainbow arc -->
+        <svg viewBox="0 0 1440 220" fill="none" xmlns="http://www.w3.org/2000/svg"
+             class="w-full h-auto absolute bottom-0 left-0 opacity-40" preserveAspectRatio="none">
+            <path d="M-80 220 Q720 40 1520 220" stroke="#9CA3AF" stroke-opacity="0.18" stroke-width="24"/>
+            <path d="M-80 250 Q720 70 1520 250" stroke="#6B7280" stroke-opacity="0.12" stroke-width="18"/>
+        </svg>
+    </div>
+
+    <!-- ==================== LOGIN VIEW (#login-view) — VISIBLE BY DEFAULT ==================== -->
+    <section id="login-view" class="relative z-10 min-h-screen flex items-center justify-center p-4">
+        <div class="w-full max-w-sm bg-white rounded-3xl p-6 neo-border neo-shadow text-center">
+            <!-- Logo Slot (SVG default, replaceable via upload) -->
+            <div class="mx-auto mb-3 w-20 h-20 rounded-2xl bg-rk-yellow neo-border neo-shadow-sm overflow-hidden flex items-center justify-center" data-logo-container>
+                <!-- Populated by JS -->
+            </div>
+
+            <span class="inline-block bg-rk-blue/10 text-rk-blue font-heading text-[11px] font-semibold px-3 py-0.5 rounded-full neo-border mb-2">
+                Bimba Calistung 3–8 Tahun
+            </span>
+            <h1 class="font-heading text-2xl font-bold leading-tight mb-1">
+                <span class="text-rk-red">Rainbow</span> <span class="text-rk-blue">Kids</span> Alauddin
+            </h1>
+            <p class="text-xs font-semibold text-rk-navy/70 mb-5">
+                Masukkan nama panggilan anak untuk mulai bermain &amp; belajar!
+            </p>
+
+            <form id="login-form" class="space-y-3 text-left">
+                <div>
+                    <label for="login-child-name" class="block font-heading text-xs font-semibold mb-1.5">
+                        Nama Anak
+                    </label>
+                    <input
+                        id="login-child-name"
+                        type="text"
+                        required
+                        maxlength="24"
+                        placeholder="Contoh: Aisyah / Rayyan"
+                        class="w-full px-3.5 py-2.5 text-sm font-semibold rounded-xl bg-rk-cream neo-border focus:outline-none focus:ring-2 focus:ring-rk-blue"
+                    >
+                </div>
+                <button
+                    type="submit"
+                    class="w-full bg-rk-yellow text-rk-navy font-heading font-bold text-sm py-2.5 rounded-full neo-border neo-shadow-sm neo-btn cursor-pointer"
+                >
+                    Masuk ✨
+                </button>
+            </form>
+
+            <p class="mt-4 text-[11px] font-semibold text-rk-navy/55">
+                Tanpa email &amp; tanpa password • Tersimpan aman di perangkat
+            </p>
+        </div>
+    </section>
+
+    <!-- ==================== MAIN APP VIEW (#app-view) ==================== -->
+    <div id="app-view" class="relative z-10 hidden min-h-screen flex flex-col">
+
+        <!-- COMPACT TOP NAVBAR (h-14) -->
+        <header class="sticky top-0 z-30 h-14 bg-white/95 backdrop-blur-md border-b-2 border-rk-navy px-4">
+            <div class="max-w-5xl mx-auto h-full flex items-center justify-between gap-2">
+                <!-- Logo + Title -->
+                <button type="button" onclick="switchTab('home')" class="flex items-center gap-2 cursor-pointer text-left">
+                    <div class="w-9 h-9 rounded-xl bg-rk-yellow neo-border neo-shadow-sm overflow-hidden flex items-center justify-center shrink-0" data-logo-container>
+                        <!-- Populated by JS -->
+                    </div>
+                    <div class="leading-none">
+                        <span class="font-heading text-base font-bold block">
+                            <span class="text-rk-red">Rainbow</span> <span class="text-rk-blue">Kids</span>
+                        </span>
+                        <span class="text-[10px] font-bold text-rk-navy/60">Alauddin • Makassar</span>
+                    </div>
+                </button>
+
+                <!-- Desktop Top Tab Bar -->
+                <nav class="hidden md:flex items-center gap-1.5" aria-label="Navigasi Utama">
+                    <button type="button" data-tab-btn="home" onclick="switchTab('home')" class="tab-btn px-3 py-1.5 rounded-full text-xs font-heading font-semibold neo-border bg-white cursor-pointer neo-btn">
+                        🏠 Home
+                    </button>
+                    <button type="button" data-tab-btn="jadwal" onclick="switchTab('jadwal')" class="tab-btn px-3 py-1.5 rounded-full text-xs font-heading font-semibold neo-border bg-white cursor-pointer neo-btn">
+                        📅 Jadwal
+                    </button>
+                    <button type="button" data-tab-btn="trial" onclick="switchTab('trial')" class="tab-btn px-3 py-1.5 rounded-full text-xs font-heading font-semibold neo-border bg-white cursor-pointer neo-btn">
+                        🎁 Trial
+                    </button>
+                    <button type="button" data-tab-btn="main" onclick="switchTab('main')" class="tab-btn px-3 py-1.5 rounded-full text-xs font-heading font-semibold neo-border bg-white cursor-pointer neo-btn">
+                        🎮 Main &amp; Belajar
+                    </button>
+                </nav>
+
+                <!-- Hamburger Button (=) -->
+                <button
+                    type="button"
+                    onclick="openDrawer()"
+                    aria-label="Buka Menu"
+                    class="w-10 h-9 rounded-xl bg-rk-yellow neo-border neo-shadow-sm neo-btn flex flex-col items-center justify-center gap-1.5 cursor-pointer shrink-0"
+                >
+                    <span class="w-5 h-0.5 bg-rk-navy rounded-full block"></span>
+                    <span class="w-5 h-0.5 bg-rk-navy rounded-full block"></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="flex-1 max-w-5xl w-full mx-auto px-4 pt-5 pb-24 md:pb-10 space-y-6">
+
+            <!-- ========== TAB 1: HOME ========== -->
+            <section id="tab-home" class="tab-panel space-y-6">
+                <!-- Hero Card -->
+                <div class="bg-rk-yellow rounded-3xl p-5 sm:p-7 neo-border neo-shadow relative overflow-hidden">
+                    <div class="max-w-xl relative z-10 space-y-3">
+                        <span class="inline-flex items-center gap-1.5 bg-rk-navy text-white font-heading text-[11px] font-semibold px-3 py-1 rounded-full">
+                            <span>🌈</span> Bimbel Calistung Anak 3–8 Tahun
+                        </span>
+                        <h1 class="font-heading text-2xl sm:text-3xl font-bold leading-tight text-rk-navy">
+                            Hai, <span id="hero-child-name" class="text-rk-red">Jagoan</span>!
+                            <span class="block text-rk-blue">Siap main &amp; belajar hari ini?</span>
+                        </h1>
+                        <p class="text-xs sm:text-sm font-semibold text-rk-navy/85 leading-relaxed">
+                            Belajar baca, tulis, dan hitung jadi seru dan bikin anak makin percaya diri di Bimba Rainbow Kids Alauddin, Makassar.
+                        </p>
+                        <div class="flex flex-wrap gap-2.5 pt-1">
+                            <button
+                                type="button"
+                                onclick="switchTab('trial')"
+                                class="bg-rk-red text-white font-heading font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full neo-border neo-shadow-sm neo-btn cursor-pointer"
+                            >
+                                🎁 Coba Gratis 2x
+                            </button>
+                            <a
+                                href="https://wa.me/6282194448989?text=Halo%20Admin%20Rainbow%20Kids%20Alauddin%2C%20saya%20ingin%20tanya%20info%20les%20calistung."
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="bg-white text-rk-navy font-heading font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full neo-border neo-shadow-sm neo-btn inline-flex items-center gap-1.5"
+                            >
+                                💬 WhatsApp Admin
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Subtle decorative sun SVG -->
+                    <svg class="hidden sm:block absolute -right-8 -bottom-8 w-44 h-44 opacity-25 pointer-events-none" viewBox="0 0 120 120" fill="none">
+                        <circle cx="60" cy="60" r="34" fill="#991B1B"/>
+                        <circle cx="60" cy="60" r="50" stroke="#1E1B4B" stroke-width="4" stroke-dasharray="10 10"/>
+                    </svg>
+                </div>
+
+                <!-- 3 Compact Highlight Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div class="bg-white rounded-2xl p-4 neo-border neo-shadow-sm flex items-start gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-blue-100 neo-border flex items-center justify-center text-lg shrink-0">👥</div>
+                        <div>
+                            <h2 class="font-heading font-bold text-sm">Kelas Kecil 3–5 Anak</h2>
+                            <p class="text-xs font-semibold text-rk-navy/70">Pendampingan sabar &amp; fokus sesuai kemampuan anak.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-4 neo-border neo-shadow-sm flex items-start gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-yellow-100 neo-border flex items-center justify-center text-lg shrink-0">🎨</div>
+                        <div>
+                            <h2 class="font-heading font-bold text-sm">Sambil Bermain</h2>
+                            <p class="text-xs font-semibold text-rk-navy/70">Metode fun learning agar anak semangat &amp; tidak bosan.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-4 neo-border neo-shadow-sm flex items-start gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-red-100 neo-border flex items-center justify-center text-lg shrink-0">🎁</div>
+                        <div>
+                            <h2 class="font-heading font-bold text-sm">Gratis Trial 2x</h2>
+                            <p class="text-xs font-semibold text-rk-navy/70">Boleh coba 2 pertemuan dulu sebelum daftar paket.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4-Photo Interactive Gallery Grid -->
+                <div class="space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                            <h2 class="font-heading text-lg font-bold">
+                                📸 Galeri <span class="text-rk-blue">Kegiatan Belajar</span>
+                            </h2>
+                            <p class="text-[11px] font-semibold text-rk-navy/65">Ketuk kartu untuk perbesar, atau upload foto asli langsung dari perangkat.</p>
+                        </div>
+                        <button
+                            type="button"
+                            onclick="openAccountModal()"
+                            class="bg-white text-rk-navy font-heading font-semibold text-xs px-3 py-1.5 rounded-full neo-border neo-shadow-sm neo-btn cursor-pointer"
+                        >
+                            ⬆️ Upload Foto
+                        </button>
+                    </div>
+
+                    <div id="gallery-grid" class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                        <!-- Rendered dynamically by JS (Inline SVG defaults + live uploaded previews) -->
+                    </div>
+                </div>
+
+                <!-- Compact Location & Contact Bar -->
+                <div class="bg-rk-soft rounded-2xl p-4 neo-border neo-shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs font-semibold">
+                    <div>
+                        <span class="font-heading font-bold text-rk-red">📍 Lokasi:</span>
+                        Jl. Sultan Alauddin, Kompleks Bumi Permata Hijau (BPH) Bumi Raya, Makassar
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2 shrink-0">
+                        <span class="bg-white px-3 py-1 rounded-full neo-border">⏰ Sen–Jum, 09.00–17.00 WITA</span>
+                        <a href="https://wa.me/6282194448989" target="_blank" rel="noopener noreferrer" class="bg-rk-yellow px-3 py-1 rounded-full neo-border neo-shadow-sm neo-btn font-heading font-bold">
+                            💬 0821-9444-8989
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== TAB 2: JADWAL ========== -->
+            <section id="tab-jadwal" class="tab-panel hidden space-y-5">
+                <div class="bg-white rounded-3xl p-5 neo-border neo-shadow">
+                    <h2 class="font-heading text-xl font-bold mb-1">📅 Jadwal &amp; <span class="text-rk-blue">Paket Belajar</span></h2>
+                    <p class="text-xs font-semibold text-rk-navy/70 mb-4">
+                        Durasi 1 jam per sesi (Senin–Jumat, 09.00–17.00 WITA). Pilih frekuensi mingguan &amp; waktu favorit anak.
+                    </p>
+
+                    <!-- Frequency Selector -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-5" id="package-selector">
+                        <!-- Populated by JS -->
+                    </div>
+
+                    <!-- Session Preference Checker -->
+                    <div class="bg-rk-cream rounded-2xl p-4 neo-border space-y-3">
+                        <h3 class="font-heading text-sm font-bold">🕒 Pilih Sesi Favorit</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="session-selector">
+                            <!-- Populated by JS -->
+                        </div>
+                        <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 border-t border-rk-navy/15">
+                            <p class="text-xs font-semibold">
+                                Pilihan kamu: <strong id="selected-schedule-summary" class="text-rk-red">3x Seminggu • Pagi (09.00–11.00 WITA)</strong>
+                            </p>
+                            <button
+                                type="button"
+                                onclick="applyScheduleToTrial()"
+                                class="bg-rk-blue text-white font-heading font-bold text-xs px-4 py-2 rounded-full neo-border neo-shadow-sm neo-btn cursor-pointer shrink-0"
+                            >
+                                Daftar Free Trial dengan Jadwal Ini →
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== TAB 3: TRIAL ========== -->
+            <section id="tab-trial" class="tab-panel hidden space-y-5">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-start">
+                    <!-- Registration Form -->
+                    <form id="trial-form" class="md:col-span-7 bg-white rounded-3xl p-5 neo-border neo-shadow space-y-3">
+                        <div>
+                            <h2 class="font-heading text-xl font-bold">🎁 Daftar <span class="text-rk-red">Free Trial 2x</span></h2>
+                            <p class="text-xs font-semibold text-rk-navy/70">Isi data singkat di bawah, lalu kirim langsung ke WhatsApp admin.</p>
+                        </div>
+                        <div>
+                            <label for="tChildName" class="block font-heading text-xs font-semibold mb-1">Nama Anak</label>
+                            <input id="tChildName" type="text" required placeholder="Nama anak" class="w-full px-3 py-2 text-xs font-semibold rounded-xl bg-rk-cream neo-border focus:outline-none focus:ring-2 focus:ring-rk-blue">
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label for="tParentName" class="block font-heading text-xs font-semibold mb-1">Nama Orang Tua</label>
+                                <input id="tParentName" type="text" required placeholder="Nama Ayah / Bunda" class="w-full px-3 py-2 text-xs font-semibold rounded-xl bg-rk-cream neo-border focus:outline-none focus:ring-2 focus:ring-rk-blue">
+                            </div>
+                            <div>
+                                <label for="tChildAge" class="block font-heading text-xs font-semibold mb-1">Usia Anak (3–8 Tahun)</label>
+                                <select id="tChildAge" required class="w-full px-3 py-2 text-xs font-semibold rounded-xl bg-rk-cream neo-border focus:outline-none">
+                                    <option value="3 tahun">3 tahun</option>
+                                    <option value="4 tahun">4 tahun</option>
+                                    <option value="5 tahun" selected>5 tahun</option>
+                                    <option value="6 tahun">6 tahun</option>
+                                    <option value="7 tahun">7 tahun</option>
+                                    <option value="8 tahun">8 tahun</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label for="tPackage" class="block font-heading text-xs font-semibold mb-1">Rencana Paket</label>
+                                <select id="tPackage" class="w-full px-3 py-2 text-xs font-semibold rounded-xl bg-rk-cream neo-border focus:outline-none">
+                                    <option value="Free Trial 2x (Coba Gratis)">Free Trial 2x (Coba Gratis)</option>
+                                    <option value="Paket 2x Seminggu">Paket 2x Seminggu</option>
+                                    <option value="Paket 3x Seminggu">Paket 3x Seminggu</option>
+                                    <option value="Paket 4x Seminggu">Paket 4x Seminggu</option>
+                                    <option value="Paket 5x Seminggu">Paket 5x Seminggu</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="tSchedule" class="block font-heading text-xs font-semibold mb-1">Hari &amp; Waktu Pilihan</label>
+                                <select id="tSchedule" required class="w-full px-3 py-2 text-xs font-semibold rounded-xl bg-rk-cream neo-border focus:outline-none">
+                                    <option value="Pagi (09.00–11.00 WITA)">Pagi (09.00–11.00 WITA)</option>
+                                    <option value="Siang (11.00–14.00 WITA)">Siang (11.00–14.00 WITA)</option>
+                                    <option value="Sore (14.00–17.00 WITA)">Sore (14.00–17.00 WITA)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="w-full bg-rk-red text-white font-heading font-bold text-xs sm:text-sm py-2.5 rounded-full neo-border neo-shadow-sm neo-btn cursor-pointer">
+                            💬 Kirim ke WhatsApp Admin (0821-9444-8989)
+                        </button>
+                    </form>
+
+                    <!-- Live Summary Card -->
+                    <div class="md:col-span-5 bg-rk-yellow rounded-3xl p-5 neo-border neo-shadow space-y-3">
+                        <h3 class="font-heading text-base font-bold">📋 Ringkasan Pendaftaran</h3>
+                        <div class="bg-white rounded-2xl p-3.5 neo-border space-y-1.5 text-xs font-semibold">
+                            <div><span class="text-rk-navy/60">Nama Anak:</span> <strong id="prev-name">-</strong></div>
+                            <div><span class="text-rk-navy/60">Orang Tua:</span> <strong id="prev-parent">-</strong></div>
+                            <div><span class="text-rk-navy/60">Usia:</span> <strong id="prev-age">5 tahun</strong></div>
+                            <div><span class="text-rk-navy/60">Paket:</span> <strong id="prev-pkg">Free Trial 2x (Coba Gratis)</strong></div>
+                            <div><span class="text-rk-navy/60">Jadwal:</span> <strong id="prev-sched">Pagi (09.00–11.00 WITA)</strong></div>
+                        </div>
+                        <p class="text-[11px] font-semibold text-rk-navy/80 leading-relaxed">
+                            Lokasi: Jl. Sultan Alauddin, Kompleks Bumi Permata Hijau (BPH) Bumi Raya, Makassar.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ========== TAB 4: MAIN & BELAJAR ========== -->
+            <section id="tab-main" class="tab-panel hidden space-y-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- Mini Game Tebak Huruf & Angka -->
+                    <div class="bg-white rounded-3xl p-5 neo-border neo-shadow space-y-3">
+                        <div class="flex items-center justify-between">
+                            <h2 class="font-heading text-lg font-bold">🎮 Tebak Huruf &amp; Angka</h2>
+                            <span id="game-score-badge" class="bg-rk-yellow px-2.5 py-0.5 rounded-full neo-border font-heading text-xs font-bold">⭐ 0</span>
+                        </div>
+                        <div class="bg-rk-cream rounded-2xl p-4 neo-border text-center space-y-2">
+                            <p id="quiz-question" class="text-xs font-bold text-rk-navy/75">Huruf apakah setelah A?</p>
+                            <div id="quiz-prompt" class="font-heading text-4xl font-bold text-rk-blue">A → ?</div>
+                        </div>
+                        <div id="quiz-options" class="grid grid-cols-3 gap-2.5">
+                            <!-- Populated by JS -->
+                        </div>
+                        <p id="quiz-feedback" class="text-center text-xs font-heading font-bold min-h-[1.25rem]"></p>
+                    </div>
+
+                    <!-- Papan Stiker Bintang & Kata Semangat -->
+                    <div class="space-y-4">
+                        <div class="bg-white rounded-3xl p-5 neo-border neo-shadow space-y-3">
+                            <div class="flex items-center justify-between">
+                                <h2 class="font-heading text-lg font-bold">🌟 Papan Stiker Bintang</h2>
+                                <button type="button" onclick="resetStickers()" class="text-[11px] font-bold text-rk-red underline cursor-pointer">Reset</button>
+                            </div>
+                            <p class="text-xs font-semibold text-rk-navy/70">Ketuk bintang setiap kali selesai belajar atau bermain!</p>
+                            <div id="sticker-board" class="grid grid-cols-5 gap-2">
+                                <!-- 10 interactive star stickers -->
+                            </div>
+                        </div>
+
+                        <div class="bg-rk-yellow rounded-3xl p-5 neo-border neo-shadow space-y-2">
+                            <div class="flex items-center justify-between">
+                                <h3 class="font-heading text-sm font-bold">💛 Kata Semangat Hari Ini</h3>
+                                <button type="button" onclick="nextQuote()" class="bg-white px-2.5 py-1 rounded-full neo-border text-[11px] font-heading font-bold cursor-pointer neo-btn">Acak</button>
+                            </div>
+                            <p id="daily-quote" class="font-heading text-base font-semibold leading-snug text-rk-navy">
+                                "Setiap huruf yang kamu kenal adalah langkah hebat menuju bintang!"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- COMPACT FOOTER -->
+        <footer class="bg-rk-navy text-white py-4 px-4 text-center text-[11px] font-semibold mt-auto mb-16 md:mb-0">
+            <span class="text-rk-yellow font-heading font-bold">Bimba Rainbow Kids Alauddin</span> •
+            Jl. Sultan Alauddin, Kompleks Bumi Permata Hijau (BPH) Bumi Raya, Makassar •
+            WA: <a href="https://wa.me/6282194448989" target="_blank" rel="noopener noreferrer" class="underline hover:text-rk-yellow">0821-9444-8989</a>
+        </footer>
+
+        <!-- MOBILE FIXED BOTTOM HOME BAR -->
+        <nav class="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-white border-t-2 border-rk-navy px-2 py-1.5" aria-label="Home Bar Mobile">
+            <div class="grid grid-cols-4 gap-1 max-w-md mx-auto">
+                <button type="button" data-tab-btn="home" onclick="switchTab('home')" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-heading font-semibold border-2 border-transparent cursor-pointer">
+                    <span class="text-base leading-none mb-0.5">🏠</span>Home
+                </button>
+                <button type="button" data-tab-btn="jadwal" onclick="switchTab('jadwal')" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-heading font-semibold border-2 border-transparent cursor-pointer">
+                    <span class="text-base leading-none mb-0.5">📅</span>Jadwal
+                </button>
+                <button type="button" data-tab-btn="trial" onclick="switchTab('trial')" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-heading font-semibold border-2 border-transparent cursor-pointer">
+                    <span class="text-base leading-none mb-0.5">🎁</span>Trial
+                </button>
+                <button type="button" data-tab-btn="main" onclick="switchTab('main')" class="tab-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-heading font-semibold border-2 border-transparent cursor-pointer">
+                    <span class="text-base leading-none mb-0.5">🎮</span>Belajar
+                </button>
+            </div>
+        </nav>
+    </div>
+
+    <!-- ==================== DRAWER MENU (=) ==================== -->
+    <div id="drawer-overlay" class="fixed inset-0 z-40 hidden bg-rk-navy/60 backdrop-blur-xs">
+        <div class="absolute right-0 top-0 bottom-0 w-72 max-w-[85vw] bg-rk-cream border-l-2 border-rk-navy p-5 flex flex-col gap-3">
+            <div class="flex items-center justify-between pb-3 border-b-2 border-rk-navy/15">
+                <span class="font-heading font-bold text-lg">Menu</span>
+                <button type="button" onclick="closeDrawer()" aria-label="Tutup Menu" class="w-8 h-8 rounded-lg bg-white neo-border neo-shadow-sm font-heading font-bold cursor-pointer">✕</button>
+            </div>
+
+            <button type="button" onclick="closeDrawer(); openAccountModal();" class="w-full bg-rk-yellow text-rk-navy font-heading font-bold text-sm px-4 py-2.5 rounded-xl neo-border neo-shadow-sm neo-btn text-left flex items-center gap-2 cursor-pointer">
+                <span>👤</span> Akun (<span id="drawer-child-name">Jagoan</span>)
+            </button>
+
+            <div class="space-y-2 pt-1">
+                <p class="text-[11px] font-bold text-rk-navy/50 uppercase px-1">Navigasi Cepat</p>
+                <button type="button" onclick="closeDrawer(); switchTab('home');" class="w-full bg-white text-left px-3.5 py-2 rounded-xl neo-border text-xs font-heading font-semibold cursor-pointer">🏠 Home</button>
+                <button type="button" onclick="closeDrawer(); switchTab('jadwal');" class="w-full bg-white text-left px-3.5 py-2 rounded-xl neo-border text-xs font-heading font-semibold cursor-pointer">📅 Jadwal &amp; Paket</button>
+                <button type="button" onclick="closeDrawer(); switchTab('trial');" class="w-full bg-white text-left px-3.5 py-2 rounded-xl neo-border text-xs font-heading font-semibold cursor-pointer">🎁 Daftar Free Trial 2x</button>
+                <button type="button" onclick="closeDrawer(); switchTab('main');" class="w-full bg-white text-left px-3.5 py-2 rounded-xl neo-border text-xs font-heading font-semibold cursor-pointer">🎮 Main &amp; Belajar</button>
+            </div>
+
+            <div class="mt-auto pt-3 border-t-2 border-rk-navy/15 space-y-2">
+                <a href="https://wa.me/6282194448989" target="_blank" rel="noopener noreferrer" class="block w-full bg-rk-blue text-white text-center font-heading font-bold text-xs py-2.5 rounded-xl neo-border neo-shadow-sm">
+                    💬 Chat Admin 0821-9444-8989
+                </a>
+                <button type="button" onclick="logoutChild()" class="w-full bg-white text-rk-red font-heading font-bold text-xs py-2 rounded-xl neo-border cursor-pointer">
+                    🚪 Ganti Nama / Keluar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== ACCOUNT MODAL ==================== -->
+    <div id="account-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-rk-navy/70 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full max-h-[88vh] overflow-y-auto p-5 neo-border neo-shadow relative space-y-4">
+            <button type="button" onclick="closeAccountModal()" aria-label="Tutup" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-rk-yellow neo-border neo-shadow-sm font-heading font-bold cursor-pointer">✕</button>
+
+            <div class="flex items-center gap-3 pr-8">
+                <div class="w-12 h-12 rounded-xl bg-rk-yellow neo-border neo-shadow-sm overflow-hidden flex items-center justify-center shrink-0" data-logo-container></div>
+                <div>
+                    <span class="inline-block bg-rk-blue text-white font-heading text-[10px] font-semibold px-2 py-0.5 rounded-full">Akun Belajar</span>
+                    <h3 class="font-heading font-bold text-lg leading-tight">
+                        Selamat datang, <span id="account-child-name" class="text-rk-red">Jagoan</span>!
+                    </h3>
+                </div>
+            </div>
+
+            <!-- Evergreen Feature 1: Lencana Semangat -->
+            <div class="bg-rk-cream rounded-2xl p-3.5 neo-border space-y-1.5">
+                <h4 class="font-heading text-xs font-bold">🏅 Lencana Semangat</h4>
+                <div class="flex flex-wrap gap-1.5 text-[11px] font-bold">
+                    <span class="bg-yellow-200 px-2.5 py-0.5 rounded-full neo-border">🌟 Rajin Membaca</span>
+                    <span class="bg-blue-100 px-2.5 py-0.5 rounded-full neo-border">✏️ Jago Menulis</span>
+                    <span class="bg-red-100 px-2.5 py-0.5 rounded-full neo-border">🔢 Pintar Berhitung</span>
+                </div>
+            </div>
+
+            <!-- Evergreen Feature 2: Checklist Persiapan Anak -->
+            <div class="bg-rk-cream rounded-2xl p-3.5 neo-border space-y-1.5 text-xs font-semibold">
+                <h4 class="font-heading text-xs font-bold">✅ Checklist Persiapan Anak</h4>
+                <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" class="accent-rk-blue"> Botol minum sudah terisi</label>
+                <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" class="accent-rk-blue"> Pensil &amp; penghapus siap</label>
+                <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" class="accent-rk-blue"> Semangat &amp; senyum ceria</label>
+            </div>
+
+            <!-- Evergreen Feature 3: Tips Belajar di Rumah -->
+            <div class="bg-rk-cream rounded-2xl p-3.5 neo-border text-xs font-semibold space-y-1">
+                <h4 class="font-heading text-xs font-bold">💡 Tips Belajar di Rumah</h4>
+                <p class="text-rk-navy/80">Ajak anak belajar 10–15 menit sehari sambil bermain tebak huruf di sekitar rumah agar tetap menyenangkan.</p>
+            </div>
+
+            <!-- Upload Logo & 4 Activity Photos (Live FileReader) -->
+            <div class="bg-rk-soft rounded-2xl p-3.5 neo-border space-y-2.5">
+                <h4 class="font-heading text-xs font-bold">🖼️ Upload Logo &amp; Foto Kegiatan (Preview Instan)</h4>
+                <label class="flex items-center justify-between bg-white px-3 py-2 rounded-xl neo-border text-xs font-bold cursor-pointer hover:bg-rk-yellow/30">
+                    <span>🌈 Upload Logo Rainbow Kids</span>
+                    <input type="file" accept="image/*" class="hidden" onchange="handleLogoUpload(event)">
+                </label>
+                <div class="grid grid-cols-2 gap-2">
+                    <label class="bg-white px-2.5 py-2 rounded-xl neo-border text-[11px] font-bold text-center cursor-pointer hover:bg-rk-yellow/30">
+                        📷 Foto 1
+                        <input type="file" accept="image/*" class="hidden" onchange="handleGalleryUpload(event, 0)">
+                    </label>
+                    <label class="bg-white px-2.5 py-2 rounded-xl neo-border text-[11px] font-bold text-center cursor-pointer hover:bg-rk-yellow/30">
+                        📷 Foto 2
+                        <input type="file" accept="image/*" class="hidden" onchange="handleGalleryUpload(event, 1)">
+                    </label>
+                    <label class="bg-white px-2.5 py-2 rounded-xl neo-border text-[11px] font-bold text-center cursor-pointer hover:bg-rk-yellow/30">
+                        📷 Foto 3
+                        <input type="file" accept="image/*" class="hidden" onchange="handleGalleryUpload(event, 2)">
+                    </label>
+                    <label class="bg-white px-2.5 py-2 rounded-xl neo-border text-[11px] font-bold text-center cursor-pointer hover:bg-rk-yellow/30">
+                        📷 Foto 4
+                        <input type="file" accept="image/*" class="hidden" onchange="handleGalleryUpload(event, 3)">
+                    </label>
+                </div>
+            </div>
+
+            <button type="button" onclick="logoutChild()" class="w-full bg-rk-red text-white font-heading font-bold text-xs py-2.5 rounded-full neo-border neo-shadow-sm neo-btn cursor-pointer">
+                🚪 Ganti Nama / Keluar
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== LIGHTBOX MODAL ==================== -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-rk-navy/75 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-3 neo-border neo-shadow relative">
+            <button type="button" onclick="closeLightbox()" aria-label="Tutup Foto" class="absolute -top-3 -right-3 w-8 h-8 rounded-full bg-rk-yellow neo-border neo-shadow-sm font-heading font-bold cursor-pointer">✕</button>
+            <div id="lightbox-media" class="rounded-xl overflow-hidden bg-rk-cream neo-border aspect-square flex items-center justify-center"></div>
+            <p id="lightbox-caption" class="mt-2.5 text-center font-heading font-semibold text-xs sm:text-sm"></p>
+        </div>
+    </div>
+
+    <!-- ==================== SAFE JAVASCRIPT ==================== -->
+    <script>
+        const ADMIN_WA = '6282194448989';
+
+        // In-memory fallback storage so app NEVER crashes in sandboxed iframes
+        const memoryStore = {};
+        function safeGet(key, fallback = null) {
+            try {
+                const v = window.localStorage.getItem(key);
+                return v !== null ? v : (key in memoryStore ? memoryStore[key] : fallback);
+            } catch (e) {
+                return key in memoryStore ? memoryStore[key] : fallback;
+            }
+        }
+        function safeSet(key, value) {
+            memoryStore[key] = value;
+            try {
+                window.localStorage.setItem(key, value);
+            } catch (e) {
+                // Ignore storage quota/security errors
+            }
+        }
+        function safeRemove(key) {
+            delete memoryStore[key];
+            try {
+                window.localStorage.removeItem(key);
+            } catch (e) {
+                // Ignore
+            }
+        }
+
+        // Default inline SVG logo (zero broken images)
+        const DEFAULT_LOGO_SVG = `
+            <svg viewBox="0 0 100 100" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100" height="100" fill="#FFD93D"/>
+                <path d="M16 68a34 34 0 0 1 68 0" stroke="#991B1B" stroke-width="7" fill="none" stroke-linecap="round"/>
+                <path d="M26 68a24 24 0 0 1 48 0" stroke="#2563EB" stroke-width="7" fill="none" stroke-linecap="round"/>
+                <path d="M36 68a14 14 0 0 1 28 0" stroke="#1E1B4B" stroke-width="6" fill="none" stroke-linecap="round"/>
+                <circle cx="50" cy="70" r="6" fill="#FFFFFF" stroke="#1E1B4B" stroke-width="3"/>
+            </svg>
+        `;
+
+        // Default 4 gallery cards with crisp inline SVGs
+        const gallerySlots = [
+            { title: 'Suasana Kelas', caption: 'Belajar ceria bersama di kelas kecil 3–5 anak', bg: '#DBEAFE', emoji: '🏫', uploaded: null },
+            { title: 'Kelompok Kecil', caption: 'Pendampingan sabar agar anak lebih fokus', bg: '#FEF3C7', emoji: '👫', uploaded: null },
+            { title: 'Baca & Tulis', caption: 'Latihan membaca dan menulis suku kata', bg: '#FEE2E2', emoji: '📖', uploaded: null },
+            { title: 'Hitung Seru', caption: 'Belajar berhitung sambil bermain penuh warna', bg: '#E0E7FF', emoji: '🔢', uploaded: null },
+        ];
+
+        function renderLogos() {
+            const savedLogo = safeGet('rk_logo_data', '');
+            document.querySelectorAll('[data-logo-container]').forEach(el => {
+                if (savedLogo) {
+                    el.innerHTML = `<img src="${savedLogo}" alt="Logo Rainbow Kids" class="w-full h-full object-cover">`;
+                } else {
+                    el.innerHTML = DEFAULT_LOGO_SVG;
+                }
+            });
+        }
+
+        function handleLogoUpload(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const dataUrl = e.target.result;
+                safeSet('rk_logo_data', dataUrl);
+                renderLogos();
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function renderGallery() {
+            const grid = document.getElementById('gallery-grid');
+            if (!grid) return;
+            grid.innerHTML = gallerySlots.map((slot, idx) => {
+                const media = slot.uploaded
+                    ? `<img src="${slot.uploaded}" alt="${slot.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">`
+                    : `<div class="w-full h-full flex flex-col items-center justify-center p-3 text-center" style="background:${slot.bg}">
+                           <span class="text-4xl mb-1">${slot.emoji}</span>
+                           <span class="text-[10px] font-bold text-rk-navy/60">Ketuk / Upload Foto</span>
+                       </div>`;
+                return `
+                    <button type="button" onclick="openLightbox(${idx})" class="group bg-white rounded-2xl p-1.5 neo-border neo-shadow-sm overflow-hidden text-left cursor-pointer neo-btn">
+                        <div class="aspect-square rounded-xl overflow-hidden neo-border">
+                            ${media}
+                        </div>
+                        <p class="mt-1.5 px-1 text-[11px] font-heading font-semibold truncate">${slot.title}</p>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function handleGalleryUpload(event, index) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                gallerySlots[index].uploaded = e.target.result;
+                safeSet('rk_gallery_' + index, e.target.result);
+                renderGallery();
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function openLightbox(index) {
+            const slot = gallerySlots[index];
+            const mediaEl = document.getElementById('lightbox-media');
+            if (slot.uploaded) {
+                mediaEl.innerHTML = `<img src="${slot.uploaded}" alt="${slot.title}" class="w-full h-full object-contain">`;
+            } else {
+                mediaEl.innerHTML = `<div class="w-full h-full flex flex-col items-center justify-center p-6 text-center" style="background:${slot.bg}">
+                    <span class="text-6xl mb-3">${slot.emoji}</span>
+                    <p class="font-heading font-bold text-base">${slot.title}</p>
+                    <p class="text-xs font-semibold text-rk-navy/70 mt-1">Gunakan menu Akun → Upload Foto untuk memasang foto asli.</p>
+                </div>`;
+            }
+            document.getElementById('lightbox-caption').textContent = slot.caption;
+            const modal = document.getElementById('lightbox-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightbox-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Auth / Personalization
+        let currentChild = '';
+        function applyChildName(name) {
+            currentChild = name || 'Jagoan';
+            document.getElementById('hero-child-name').textContent = currentChild;
+            document.getElementById('drawer-child-name').textContent = currentChild;
+            document.getElementById('account-child-name').textContent = currentChild;
+            const tName = document.getElementById('tChildName');
+            if (tName && !tName.value) tName.value = currentChild;
+            updateTrialPreview();
+        }
+
+        function showAppView(name) {
+            applyChildName(name);
+            document.getElementById('login-view').classList.add('hidden');
+            document.getElementById('app-view').classList.remove('hidden');
+            switchTab('home');
+        }
+
+        function logoutChild() {
+            safeRemove('rk_child_name');
+            closeDrawer();
+            closeAccountModal();
+            document.getElementById('app-view').classList.add('hidden');
+            document.getElementById('login-view').classList.remove('hidden');
+            document.getElementById('login-child-name').value = '';
+        }
+
+        document.getElementById('login-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const val = document.getElementById('login-child-name').value.trim();
+            if (!val) return;
+            safeSet('rk_child_name', val);
+            showAppView(val);
+        });
+
+        // Tabs
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+            const active = document.getElementById('tab-' + tabId);
+            if (active) active.classList.remove('hidden');
+
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                if (btn.getAttribute('data-tab-btn') === tabId) {
+                    btn.classList.add('tab-active');
+                } else {
+                    btn.classList.remove('tab-active');
+                }
+            });
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Drawer & Account Modal
+        function openDrawer() {
+            document.getElementById('drawer-overlay').classList.remove('hidden');
+        }
+        function closeDrawer() {
+            document.getElementById('drawer-overlay').classList.add('hidden');
+        }
+        function openAccountModal() {
+            const modal = document.getElementById('account-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+        function closeAccountModal() {
+            const modal = document.getElementById('account-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Jadwal Selector
+        const packages = ['2x Seminggu', '3x Seminggu', '4x Seminggu', '5x Seminggu'];
+        const sessions = ['Pagi (09.00–11.00 WITA)', 'Siang (11.00–14.00 WITA)', 'Sore (14.00–17.00 WITA)'];
+        let selectedPkg = '3x Seminggu';
+        let selectedSession = 'Pagi (09.00–11.00 WITA)';
+
+        function renderScheduleSelectors() {
+            document.getElementById('package-selector').innerHTML = packages.map(pkg => `
+                <button type="button" onclick="selectPkg('${pkg}')" class="p-3 rounded-2xl neo-border text-xs font-heading font-bold cursor-pointer neo-btn ${selectedPkg === pkg ? 'bg-rk-yellow neo-shadow-sm' : 'bg-rk-cream'}">
+                    ${pkg}
+                </button>
+            `).join('');
+
+            document.getElementById('session-selector').innerHTML = sessions.map(s => `
+                <button type="button" onclick="selectSession('${s}')" class="p-2.5 rounded-xl neo-border text-xs font-semibold cursor-pointer ${selectedSession === s ? 'bg-rk-blue text-white neo-shadow-sm' : 'bg-white'}">
+                    ${s}
+                </button>
+            `).join('');
+
+            document.getElementById('selected-schedule-summary').textContent = `${selectedPkg} • ${selectedSession}`;
+        }
+        function selectPkg(pkg) { selectedPkg = pkg; renderScheduleSelectors(); }
+        function selectSession(s) { selectedSession = s; renderScheduleSelectors(); }
+        function applyScheduleToTrial() {
+            document.getElementById('tPackage').value = `Paket ${selectedPkg}`;
+            document.getElementById('tSchedule').value = selectedSession;
+            updateTrialPreview();
+            switchTab('trial');
+        }
+
+        // Trial Form Live Summary & WhatsApp Submit
+        function updateTrialPreview() {
+            document.getElementById('prev-name').textContent = document.getElementById('tChildName').value.trim() || '-';
+            document.getElementById('prev-parent').textContent = document.getElementById('tParentName').value.trim() || '-';
+            document.getElementById('prev-age').textContent = document.getElementById('tChildAge').value;
+            document.getElementById('prev-pkg').textContent = document.getElementById('tPackage').value;
+            document.getElementById('prev-sched').textContent = document.getElementById('tSchedule').value;
+        }
+        ['tChildName', 'tParentName', 'tChildAge', 'tPackage', 'tSchedule'].forEach(id => {
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.addEventListener('input', updateTrialPreview);
+            el.addEventListener('change', updateTrialPreview);
+        });
+        document.getElementById('trial-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const msg = `Halo Admin Rainbow Kids Alauddin,%0ASaya ingin mendaftar *${document.getElementById('tPackage').value}*:%0A- Nama Anak: ${document.getElementById('tChildName').value.trim()}%0A- Orang Tua: ${document.getElementById('tParentName').value.trim()}%0A- Usia: ${document.getElementById('tChildAge').value}%0A- Jadwal: ${document.getElementById('tSchedule').value}%0ATerima kasih!`;
+            window.open(`https://wa.me/${ADMIN_WA}?text=${msg}`, '_blank');
+        });
+
+        // Mini Game Tebak Huruf & Angka
+        const quizList = [
+            { q: 'Huruf apakah setelah A?', prompt: 'A → ?', opts: ['B', 'C', 'D'], ans: 'B' },
+            { q: 'Berapakah hasil 1 + 1?', prompt: '1 + 1 = ?', opts: ['1', '2', '3'], ans: '2' },
+            { q: 'Huruf apakah setelah C?', prompt: 'C → ?', opts: ['B', 'D', 'E'], ans: 'D' },
+            { q: 'Berapakah hasil 2 + 1?', prompt: '2 + 1 = ?', opts: ['3', '4', '2'], ans: '3' },
+            { q: 'Huruf awal kata "BOLA" adalah?', prompt: '⚽ _OLA', opts: ['A', 'B', 'K'], ans: 'B' },
+        ];
+        let quizIdx = 0;
+        let gameScore = 0;
+        function renderQuiz() {
+            const item = quizList[quizIdx];
+            document.getElementById('quiz-question').textContent = item.q;
+            document.getElementById('quiz-prompt').textContent = item.prompt;
+            document.getElementById('quiz-feedback').textContent = '';
+            document.getElementById('quiz-options').innerHTML = item.opts.map(opt => `
+                <button type="button" onclick="answerQuiz('${opt}')" class="bg-rk-yellow font-heading font-bold text-lg py-2.5 rounded-xl neo-border neo-shadow-sm neo-btn cursor-pointer">${opt}</button>
+            `).join('');
+        }
+        function answerQuiz(choice) {
+            const item = quizList[quizIdx];
+            const fb = document.getElementById('quiz-feedback');
+            if (choice === item.ans) {
+                gameScore++;
+                document.getElementById('game-score-badge').textContent = '⭐ ' + gameScore;
+                fb.textContent = 'Yeay! Benar sekali! 🎉';
+                fb.className = 'text-center text-xs font-heading font-bold text-green-700 min-h-[1.25rem]';
+                setTimeout(() => {
+                    quizIdx = (quizIdx + 1) % quizList.length;
+                    renderQuiz();
+                }, 700);
+            } else {
+                fb.textContent = 'Yuk coba lagi, pasti bisa! 😊';
+                fb.className = 'text-center text-xs font-heading font-bold text-rk-red min-h-[1.25rem]';
+            }
+        }
+
+        // Sticker Board (safely persisted)
+        let stickers = [];
+        try {
+            stickers = JSON.parse(safeGet('rk_stickers', '[]')) || [];
+        } catch (e) { stickers = []; }
+        function renderStickers() {
+            const board = document.getElementById('sticker-board');
+            let html = '';
+            for (let i = 0; i < 10; i++) {
+                const active = stickers.includes(i);
+                html += `<button type="button" onclick="toggleSticker(${i})" class="aspect-square rounded-xl neo-border text-xl flex items-center justify-center cursor-pointer neo-btn ${active ? 'bg-rk-yellow neo-shadow-sm' : 'bg-rk-cream opacity-60'}">${active ? '⭐' : '☆'}</button>`;
+            }
+            board.innerHTML = html;
+        }
+        function toggleSticker(idx) {
+            if (stickers.includes(idx)) {
+                stickers = stickers.filter(i => i !== idx);
+            } else {
+                stickers.push(idx);
+            }
+            safeSet('rk_stickers', JSON.stringify(stickers));
+            renderStickers();
+        }
+        function resetStickers() {
+            stickers = [];
+            safeSet('rk_stickers', '[]');
+            renderStickers();
+        }
+
+        // Daily Quotes
+        const quotes = [
+            '"Setiap huruf yang kamu kenal adalah langkah hebat menuju bintang!"',
+            '"Belajar sambil bermain membuat hati senang dan pikiran makin cerdas!"',
+            '"Tidak apa-apa pelan-pelan, yang penting selalu semangat mencoba!"',
+            '"Hebat sekali hari ini! Terus tersenyum dan jadi anak percaya diri!"'
+        ];
+        let qIdx = 0;
+        function nextQuote() {
+            qIdx = (qIdx + 1) % quotes.length;
+            document.getElementById('daily-quote').textContent = quotes[qIdx];
+        }
+
+        // Close overlays on backdrop click
+        document.getElementById('drawer-overlay').addEventListener('click', function(e) {
+            if (e.target === this) closeDrawer();
+        });
+        document.getElementById('account-modal').addEventListener('click', function(e) {
+            if (e.target === this) closeAccountModal();
+        });
+        document.getElementById('lightbox-modal').addEventListener('click', function(e) {
+            if (e.target === this) closeLightbox();
+        });
+
+        // Boot app safely
+        window.addEventListener('DOMContentLoaded', function() {
+            // Load any previously uploaded gallery images safely
+            for (let i = 0; i < gallerySlots.length; i++) {
+                const saved = safeGet('rk_gallery_' + i, '');
+                if (saved) gallerySlots[i].uploaded = saved;
+            }
+            renderLogos();
+            renderGallery();
+            renderScheduleSelectors();
+            renderQuiz();
+            renderStickers();
+
+            const savedName = safeGet('rk_child_name', '');
+            if (savedName) {
+                showAppView(savedName);
+            }
+        });
+    </script>
+</body>
+</html>
